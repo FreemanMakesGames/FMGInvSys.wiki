@@ -6,7 +6,7 @@ For the first asset, create a blueprint class that inherits from `Item`. Name it
 
 For the second asset, create a blueprint class that inherits from `ItemCore`. Name it something like `BP_BlueGemCore`. `UItemCore` inherits from `UObject`. It contains the info of this item, and exists without a physical form in the world.
 
-For the third asset, create a __widget__ blueprint. Name it something like "WBP_BlueGem". Re-parent it to `ItemWidget`. As the compiler shows, we need to add an image widget, and name it `Image_Icon`. The purpose of this widget blueprint is to give the item a representation in the inventory menu UI. So really, how it's laid out depends on your project's need. For the UI in the demo videos, I made `Image_Icon` 150x150, anchor set at the center, alignment set to (0.5, 0.5), and sized to content. This gives the item a square icon in the inventory menu UI.
+For the third asset, create a __widget__ blueprint. Name it something like `WBP_BlueGem`. Re-parent it to `ItemWidget`. As the compiler shows, we need to add an image widget, and name it `Image_Icon`. The purpose of this widget blueprint is to give the item a representation in the inventory menu UI. So really, how it's laid out depends on your project's need. For the UI in the demo videos, I made `Image_Icon` 150x150, anchor set at the center, alignment set to (0.5, 0.5), and sized to content. This gives the item a square icon in the inventory menu UI.
 
 Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint class has a property "Item Core Class". Point it to `BP_BlueGemCore`.
 
