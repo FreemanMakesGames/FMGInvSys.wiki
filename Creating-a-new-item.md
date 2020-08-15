@@ -12,7 +12,7 @@ Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint cl
 
 Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Widget Class" to `WBP_BlueGem`.
 
-At this point, we've created an item that can work with FMGInvSys.
+At this point, we've created an item that can work with FMGInvSys. Feel free to drag `BP_BlueGem` into the level.
 
 
 
