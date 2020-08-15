@@ -10,5 +10,11 @@ For the third asset, create a __widget__ blueprint. Name it something like "WBP_
 
 Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint class has a property "Item Core Class". Point it to `BP_BlueGemCore`.
 
+Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Widget Class" to `WBP_BlueGem`.
+
+At this point, we've created an item that can work with FMGInvSys.
+
+
+
 
 
