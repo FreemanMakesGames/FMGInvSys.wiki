@@ -28,7 +28,7 @@ void AFMGInvSysPlayerController::SetupInputComponent()
 ```
 If you want to open inventory menu by clicking something on the UI instead, write some code so when that piece of UI is clicked, the inventory menu is displayed. In FMGInvSys's implementation, the inventory menu is created in the player controller. But you don't necessarily have to do this.
 
-For character, maybe you already have a character class in your project. First thing you need to remember to do is to add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well.
+For character, maybe you already have a character class in your project. First thing you need to remember to do is to add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character.
 
 To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented.
 
