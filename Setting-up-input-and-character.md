@@ -1,6 +1,6 @@
 So far, the docs here have been assuming that the user of the plugin already has some character, that can roam the world, collect items, and open up the inventory menu. However that may not be the case. In this article, let's look at how to set up a character that can work with FMGInvSys.
 
-FMGInvSys actually comes with a basic character class, named `BP_FMGInvSysCharacter`, under `FMGInvSys Content` in Content Browser. It can collect, combine, dismantle, drop, destroy, and even equip items. But you do have the choice of using it, or your own character.
+FMGInvSys actually comes with a basic character class, named `BP_FMGInvSysCharacter`, under `FMGInvSys Content` in Content Browser. It can collect, combine, dismantle, drop, destroy, and even equip items. You do have options though.
 
 ### Option 1: Use what's provided by FMGInvSys
 `BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Refer to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`, to see what input needs to be set up.
