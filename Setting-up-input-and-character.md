@@ -23,5 +23,7 @@ After you've written code in your own character class, that calls `UFMGInvSysInv
 ### About expanding on FMGInvSys's character
 It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
 
+---
+At this point, you'll have a character that can navigate the world, collect FMGInvSys items, and interact with them!
 
 
