@@ -38,7 +38,7 @@ If you want to open inventory menu by clicking something on the UI instead, writ
 
 ### Character
 
-For character, maybe you already have a character class in your project. First thing you need to remember to do is to add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character. Another important thing is to make sure your character implements the `IFMGInvSysInventoryOwner` C++ interface.
+For character, maybe you already have a character class in your project. First thing you need to remember to do is to make sure your character implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character.
 
 To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented.
 
