@@ -54,7 +54,7 @@ Keep in mind that it's also okay to just grab the code in `AFMGInvSysCharacter`,
 
 After you've written code in your own character class, that calls `UFMGInvSysInventory`'s API, don't forget to set up input bindings.
 
-### About expanding on FMGInvSys's character
+## About expanding on FMGInvSys's character
 It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
 
 ---
