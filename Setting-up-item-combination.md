@@ -4,7 +4,7 @@ Let's assume that we want such an item combination: 1 Blue Gem + 1 Green Gem + 1
 
 First we need to create a blueprint class that inherits from `FMGInvSysItemCombiner`. Name it something like `BP_ItemCombiner`. The blueprint class has 2 map properties, "Class Map" and "Class Map Multiple", under the "FMGInvSys" category. They control item combinations.
 
-It's very fortunate that Unreal is powerful enough that it supports map editing in the editor. Do know that it can look a little confusing in our case at first. Start by clicking the + sign on "Class Map". You'll see "Element 0" of the map has been added. Expand element 0's __key__, by clicking ▷. Now click the + on "Item Core Classes" that just showed up, in order to insert the source items. For our example, insert `BP_BlueGemCore`, `BP_GreenGemCore`, `BP_RedGemCore`.
+It's very fortunate that Unreal is powerful enough to support map editing in the editor. Do know that it can look a little confusing in our case at first. Start by clicking the + sign on "Class Map". You'll see "Element 0" of the map has been added. Expand element 0's __key__, by clicking ▷. Now click the + on "Item Core Classes" that just showed up, in order to insert the source items. For our example, insert `BP_BlueGemCore`, `BP_GreenGemCore`, `BP_RedGemCore`.
 
 Next, for Element 0's __value__, specify `BP_WhiteGemCore`. This is the result item of the combination.
 
