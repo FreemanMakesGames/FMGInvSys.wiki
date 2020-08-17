@@ -6,6 +6,7 @@ You are suggested to read in this order:
 3. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
 4. Setting up item dismantling
 5. Setting up item usage
+
 ...
 
 Articles without a link are WIP.
