@@ -10,4 +10,4 @@ Next, for Element 0's __value__, specify `BP_WhiteGemCore`. This is the result i
 
 Now, when the player opens inventory menu, and combines the blue, green, and red gems, they will get a white gem!
 
-For an item combination with multiple result items, the process is similar. Add an entry in "Class Map Multiple", and insert source items to the "key". Then insert the multiple result items to the "value".
+For an item combination with multiple result items, the process is similar. Add an element in "Class Map Multiple", and insert source items to the "key". Then insert the multiple result items to the "value".
