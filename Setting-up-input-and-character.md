@@ -3,18 +3,21 @@ So far, the docs here have been assuming that the user of the plugin already has
 FMGInvSys actually comes with a basic character class, named `BP_FMGInvSysCharacter`, under `FMGInvSys Content` in Content Browser. It can collect, combine, dismantle, drop, destroy, and even equip items. But you do have the choice of using it, or your own character.
 
 ### Option 1: Use what's provided by FMGInvSys
-`BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template.
+`BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Refer to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`, to see what input needs to be set up.
 
-There are 2 additional input we need to set up for inventory actions. Go to Project Settings, Input, Bindings, Action Mappings. Add 2 entries, named `CollectItem` and `OpenInventory`. Set their values however you want. Note the latter entry is for opening the inventory menu.
+There are 2 additional input we need to set up for inventory actions. Go to Project Settings -> Input -> Bindings -> Action Mappings. Add 2 entries, named `CollectItem` and `OpenInventory`. Set their values however you want. Note the latter entry is for opening the inventory menu.
 
 `BP_FMGInvSysCharacter` also has a property named "Item Collection Range", under the category "FMGInvSys". This specifies the radius within which the character can collect items.
 
 Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Either set the "Default Pawn Class" in your game mode to `BP_FMGInvSysCharacter`, and put a `Player Start` actor in the level; or drag `BP_FMGInvSysCharacter` into the level, and manually possess it later in your project's code.
 
 ### Option 2: Use your own character
-Of course, you are not bound to use the character from FMGInvSys. Maybe you already have a character class in your project. To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented. FMGInvSys's C++ source code is located under `Plugins/FMGInvSys/Source/FMGInvSys/`. Take a look at the class `AFMGInvSysCharacter`. You'll see most of the functionalities are programmed to `UFMGInvSysInventory`'s API. For example, collecting item is implemented in `AFMGInvSysCharacter::Server_CollectItem_Implementation`. It simply finds adjacent `AFMGInvSysItem` actors within item collection range, gets their item cores, adds the item cores to the inventory by calling `UFMGInvSysInventory::AddItem`, and finally destroys the item's physical form from the world.
+Of course, you are not bound to use the character from FMGInvSys. Maybe you already have a character class in your project. To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented. In its C++ base class `AFMGInvSysCharacter`, you'll see most of the functionalities are programmed to `UFMGInvSysInventory`'s API. For example, collecting item is implemented in `AFMGInvSysCharacter::Server_CollectItem_Implementation`. It simply finds adjacent `AFMGInvSysItem` actors within item collection range, gets their item cores, adds the item cores to the inventory by calling `UFMGInvSysInventory::AddItem`, and finally destroys the items' physical forms from the world.
 
 Using your own character is more complicated, but also more flexible. You can have new ways of how the character interacts with items. Maybe you'll add a method that allows character to heal from items. Maybe the character will collect one item at a time, instead of all items within range. You can also skip some functionalities that are implemented in FMGInvSys's character. Lastly, it's also okay to just grab the code in `AFMGInvSysCharacter`, and put it in your own character class.
+
+### About expanding on FMGInvSys's character
+It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly here. An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
 
 
 
