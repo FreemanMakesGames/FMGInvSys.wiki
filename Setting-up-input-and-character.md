@@ -17,7 +17,7 @@ Of course, you are not bound to use the character from FMGInvSys. Maybe you alre
 Using your own character is more complicated, but also more flexible. You can have new ways of how the character interacts with items. Maybe you'll add a method that allows character to heal from items. Maybe the character will collect one item at a time, instead of all items within range. You can also skip some functionalities that are implemented in FMGInvSys's character. Lastly, it's also okay to just grab the code in `AFMGInvSysCharacter`, and put it in your own character class.
 
 ### About expanding on FMGInvSys's character
-It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly here. An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
+It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
 
 
 
