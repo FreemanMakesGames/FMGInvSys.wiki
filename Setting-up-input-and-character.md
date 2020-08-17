@@ -1,6 +1,6 @@
 Having an inventory system implies a character that can collect and drop items, as well as player's ability to open up an inventory menu to examine their current controlled character's inventory. In this article let's look at how to set those up.
 
-Here's a good document on the basics of input in Unreal: https://docs.unrealengine.com/en-US/Gameplay/Input/index.html
+Here's a good document on how input works in Unreal: https://docs.unrealengine.com/en-US/Gameplay/Input/index.html
 
 FMGInvSys actually comes with some example classes, under `FMGInvSys Content` in Content Browser. You do have the options of using or not using them.
 
