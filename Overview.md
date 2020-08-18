@@ -40,7 +40,7 @@ On the flip side, this complication can be ignored if your project is small or m
 
 Now let's look at our options, and their trade-offs.
 
-## Option: Build on the plugin's character directly
+## Option: Build on the plugin directly
 
 This option is okay only if you don't have the corresponding classes yet. Let's say you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves.
 
