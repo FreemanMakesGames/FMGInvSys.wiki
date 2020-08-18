@@ -36,7 +36,7 @@ Therefore, you, the user of the plugin, will need to write your own implementati
 
 This option is okay only if you don't have the corresponding classes yet. Let's say you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves.
 
-The tricky part is when you update the plugin, if you ever need to. Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. All of your modifications to the plugin will be lost. So in this option, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
+**The tricky part is when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. All of your modifications to the plugin will be lost. So in this option, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
 
 The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version.
 
