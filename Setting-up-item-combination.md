@@ -21,4 +21,4 @@ Next we need to access the item combiner to actually combine source items into r
 2. Calls `AFMGInvSysItemCombiner::CombineItems` to combine the source items.
 3. The result is an `FFMGInvSysItemCombinationResult` struct. If the result is not successful, do nothing. Otherwise, destroy source items cores, and add result item cores to the inventory.
 
-After you've written your implementation, when the player opens inventory menu, and combines the blue, green, and red gems, they will get a white gem!
+After you've written your implementation, or simply use what FMGInvSys provides, when the player opens inventory menu, and combines the blue, green, and red gems, they will get a white gem!
