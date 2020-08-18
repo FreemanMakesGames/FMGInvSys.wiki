@@ -28,9 +28,9 @@ Note that the division between the 2 parts is more conceptual than definitive.
 
 # Complications
 
-The reality is, the peripheral part of the plugin may not be what your project needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
+The peripheral classes is FMGInvSys's attempt to bring further convenience to the user, beyond the inventory system. But the reality is, they may not be what your project needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
 
-Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. But first, let's beware of some precaution:
+Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. You have the options of either building on those peripheral classes, or not using them at all. But first, let's beware of some precaution:
 
 ### BE CAREFUL WHEN YOU UPDATE THE PLUGIN
 
