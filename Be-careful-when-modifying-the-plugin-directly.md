@@ -1,1 +1,0 @@
-Modifying the plugin directly is fine. But when a new version of the plugin is released, and you want to update to it, you likely need to swap the entirety of the old plugin directory with the new one. So you'll need to remember to save your modification to the plugin, and re-apply it to the new version.
