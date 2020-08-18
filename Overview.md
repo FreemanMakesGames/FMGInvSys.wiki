@@ -47,11 +47,3 @@ This option requires you to evaluate how often you'll upgrade the engine, or upd
 ## Option: Write your own implementation
 
 This option is for if your project already has what FMGInvSys tries to provide, or if you want to avoid the labor that comes with updating stuff. Fortunately, it's not much work to bridge FMGInvSys with your implementations, at least in my opinion. Exactly how to do so is covered in later articles, and you can always refer to FMGInvSys's implementations.
-
-# Outro
-
-I'm sorry for the extra complications that exists in this inventory system plugin. But to me, that seems like a nature of game, which I didn't expect when starting this project. FMGInvSys's item combination took some efforts, but at this point it also appears as a challenge to make an inventory system plugin that's robust, but also flexible for various projects. Feedbacks are greatly appreciated!
-
-
-
-
