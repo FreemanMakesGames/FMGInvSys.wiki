@@ -30,17 +30,17 @@ Note that the division between the 2 parts is more conceptual than definitive.
 
 The reality is, the peripheral part of the plugin may not be what your project needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
 
-Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. There are options, and each has trade-offs.
+Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. But first, let's beware of some precaution:
+
+### BE CAREFUL WHEN YOU UPDATE THE PLUGIN
+
+**The tricky part is when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. If you've made modifications to the plugin, they will be lost. The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version. So if you will both modify and update the plugin, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin. 
+
+Now let's look at our options, and their trade-offs.
 
 ## Option: Build on the plugin's character directly
 
 This option is okay only if you don't have the corresponding classes yet. Let's say you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves.
-
-### BE CAREFUL WHEN YOU UPDATE THE PLUGIN
-
-**The tricky part is when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. All of your modifications to the plugin will be lost. So in this option, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
-
-The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version.
 
 This option requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option can yield immediate results when starting out, but requires labor when you update things.**
 
