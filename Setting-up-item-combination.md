@@ -16,7 +16,7 @@ For an item combination with multiple result items, the process is similar. Add 
 
 The item combiner is an actor, so it needs to exist in the world. In FMGInvSys's implementation, a game mode spawns an item combiner when the game starts, and provides a getter for it. Your implementation can vary, as long as the item combiner can be accessed by other classes.
 
-Next we need to access the item combiner to actually combine source items into result items. First, remember how a character has to implement the `IFMGInvSysInventoryOwner` interface, in order to work with FMGInvSys. In that interface, one method you have to implement is `Server_CombineItems`. Now let's take a look at `AFMGInvSysCharacter::Server_CombineItems_Implementation`. The logic there is fairly straightforward:
+Next we need to access the item combiner to actually combine source items into result items. First, remember how a character has to implement the `IFMGInvSysInventoryOwner` interface, in order to work with FMGInvSys. In that interface, one method you have to implement is `Server_CombineItems`. Now let's look at `AFMGInvSysCharacter::Server_CombineItems_Implementation`. The logic there is fairly straightforward:
 1. Get the item combiner from the game mode (or wherever your implementation puts it).
 2. Calls `AFMGInvSysItemCombiner::CombineItems` to combine the source items.
 3. The result is a `FFMGInvSysItemCombinationResult` struct. If the result is not successful, do nothing. Otherwise, destroy source items cores, and add result item cores to the inventory.
