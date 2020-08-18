@@ -4,13 +4,21 @@ The purpose of FMGInvSys plugin is to provide a reasonably robust inventory syst
 
 # Architecture
 
+### How to find plugin's classes
+
+The plugin's C++ code is located under `<YourProjectName>/Plugins/FMGInvSys/Source/FMGInvSys/`. The header files are in `Public/`, and the .cpp files are in `Private/`. The plugin's C++ classes are mostly organized in files of the same names. E.g. The C++ class `AFMGInvSysInventory` can be found in `FMGInvSysInventory.h` and `FMGInvSysInventory.cpp`.
+
+The plugin's blueprint classes can be accessed in the editor's Content Browser, under `FMGInvSys Content`.
+
+---
+
 The architecture of the plugin can be divided into an **integral** part and a **peripheral** part.
 
-## The integral part
+### The integral part
 
 The integral part has things like the item classes, the inventory class, the classes that make up the inventory menu, and the item combiner. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system.
 
-## The peripheral part
+### The peripheral part
 
 The peripheral part has things like a character class, a game mode, and a player controller. These are peripheral because they are outside of the scope of an inventory system plugin. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them.
 
