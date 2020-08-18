@@ -6,21 +6,35 @@ The purpose of FMGInvSys plugin is to provide a reasonably robust inventory syst
 
 The architecture of the plugin can be divided into an **integral** part and a **peripheral** part.
 
-The integral part consists of the item classes, the inventory class, and the classes that make up the inventory menu. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system plugin.
+## The integral part
 
-The peripheral part has a character class, a game mode, and a player controller. These are peripheral because they are outside of the scope of an inventory system plugin. They represent one way of how FMGInvSys can be used, but it's impossible to cover all of the different use cases. For example, FMGInvSys provides a character that can collect, combine, dismantle, drop, destroy, and even equip items. In the future it may even support healing from items, and others. But it's still much more likely that the user of the plugin requires different item usages for their project.
+The integral part has things like the item classes, the inventory class, and the classes that make up the inventory menu. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system plugin.
+
+## The peripheral part
+
+The peripheral part has things like a character class, a game mode, and a player controller. These are peripheral because they are outside of the scope of an inventory system plugin. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them.
+
+The peripheral classes represent one way of how FMGInvSys can be used, but it's impossible to cover all of the different use cases. For example, FMGInvSys provides a character that can collect, combine, dismantle, drop, destroy, and even equip items. In the future it may even support healing from items, and others. But it's still much more likely that the user of the plugin requires different item usages for their project.
 
 Note that the division between the 2 parts is more conceptual than definitive.
 
 # Complications
 
-The reality is, a game's inventory system is closely tied to its character system. And you, the user of the plugin, will need to write your own implementation, to bridge the two, and to have FMGInvSys serve your project's specific needs. There are options, and each has trade-offs.
+The reality is, the peripheral part of the plugin may not be what your project needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
+
+Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. There are options, and each has trade-offs.
 
 ## Option: Build on the plugin's character directly
 
-This option is okay only if you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves. The tricky part is when you update the plugin, if you ever need to. Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. All of your modifications to the plugin will be lost. So in this option, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
+This option is okay only if you don't have the corresponding classes yet. Let's say you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves.
 
-## If you already have a character
+The tricky part is when you update the plugin, if you ever need to. Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. All of your modifications to the plugin will be lost. So in this option, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
+
+The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version.
+
+This option requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option is convenient when starting out, but requires labor when you update things.**
+
+## Option: Write your own implementation
 
 Then you probably don't want to ditch your character for FMGInvSys's character. 
 
