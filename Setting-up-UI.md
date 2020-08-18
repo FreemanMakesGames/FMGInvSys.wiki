@@ -6,5 +6,9 @@ FMGInvSys already provides an inventory menu implementation. Its C++ base class 
 
 If you are not using FMGInvSys's player controller, then what you need to do is similar to what it does. Namely, point to the inventory menu class, binds an input to a method that displays the menu, and creates the menu widget at some point after the game starts.
 
+You do still have the freedom of tweaking the provided `WBP_InventoryMenu`. Mainly, you can change the layout and appearance. However, modifying the plugin directly does need extra [caution](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). But it's also possible to just make a copy of `WBP_InventoryMenu` and put it outside of the plugin.
+
+You can make your own blueprint subclass of `UFMGInvSysInventoryMenu` too. However, since the blueprint subclass mostly resembles a visual wrapper,  I don't think your blueprint will be much different from `WBP_InventoryMenu`.
+
 
 
