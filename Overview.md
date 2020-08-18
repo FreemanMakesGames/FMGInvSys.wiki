@@ -20,7 +20,7 @@ The integral part has things like the item classes, the inventory class, the cla
 
 ### The peripheral part
 
-The peripheral part has things like a character class, a game mode, and a player controller. These are peripheral because they are outside of the scope of an inventory system plugin. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them.
+The peripheral classes is FMGInvSys's attempt to bring further convenience to the user, beyond the scope of an inventory system. It has things like a character class, a game mode, and a player controller. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them.
 
 The peripheral classes represent one way of how FMGInvSys can be used, but it's impossible to cover all of the different use cases. For example, FMGInvSys provides a character that can collect, combine, dismantle, drop, destroy, and even equip items. In the future it may even support healing from items, and others. But it's still much more likely that the user of the plugin requires different item usages for their project.
 
@@ -28,7 +28,7 @@ Note that the division between the 2 parts is more conceptual than definitive.
 
 # Complications
 
-The peripheral classes is FMGInvSys's attempt to bring further convenience to the user, beyond the inventory system. But the reality is, they may not be what your project needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
+The reality is, the peripheral classes probably won't meet all of your project's needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too.
 
 Therefore, you, the user of the plugin, will need to write your own implementation, to have FMGInvSys serve your project's specific needs. You have the options of either building on those peripheral classes, or not using them at all. But first, let's beware of some precaution:
 
