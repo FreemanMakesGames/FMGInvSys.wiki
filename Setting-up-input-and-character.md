@@ -36,7 +36,7 @@ For a concrete example, collecting item is implemented in `AFMGInvSysCharacter::
 
 The example of item collecting happens when character interacts with the world. However, know that item usages come from inventory menu. Setting up item usages is described in [this article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages) later.
 
-Keep in mind that it's also okay to just grab the code in `AFMGInvSysCharacter`, and put it in your own character class.
+Keep in mind that it's also okay to just grab the code from FMGInvSys and put it in your own classes.
 
 After you've written code in your own character class, that calls `UFMGInvSysInventory`'s API, don't forget to set up input bindings.
 
