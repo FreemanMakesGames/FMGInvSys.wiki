@@ -8,7 +8,7 @@ If you are not using FMGInvSys's player controller, then what you need to do is 
 
 You do still have the freedom of tweaking the provided `WBP_InventoryMenu`. Mainly, you can change the layout and appearance. However, modifying the plugin directly does need extra [caution](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). But it's also possible to just make a copy of `WBP_InventoryMenu` and put it outside of the plugin.
 
-You can make your own blueprint subclass of `UFMGInvSysInventoryMenu` too. However, since the blueprint subclass mostly resembles a visual wrapper,  I don't think your blueprint will be much different from `WBP_InventoryMenu`.
+You can make your own blueprint subclass of `UFMGInvSysInventoryMenu` too. However, since the blueprint subclass is mostly a visual wrapper,  I don't think your blueprint will be much different from `WBP_InventoryMenu`.
 
 
 
