@@ -20,25 +20,13 @@ Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Eithe
 
 ## Option 2: Use your own implementations
 
-### Input
+### Input to open the inventory menu
 
-Of course, you are not bound to use FMGInvSys's implementations. You have more freedom if you use your own.
-
-For input, the concept is the same: To map some player input, to some inventory action. If you want to open inventory menu by a key press, do something similar to this:
-```cpp
-void AFMGInvSysPlayerController::SetupInputComponent()
-{
-    Super::SetupInputComponent();
-
-    if ( IsLocalController() )
-        InputComponent->BindAction( "OpenInventory", IE_Pressed, this, &AFMGInvSysPlayerController::ToggleInventoryMenu );
-}
-```
-If you want to open inventory menu by clicking something on the UI instead, write some code so when that piece of UI is clicked, the inventory menu is displayed. In FMGInvSys's implementation, the inventory menu is created in the player controller. But you don't necessarily have to do this.
+FMGInvSys's player controller creates the inventory menu widget, and sets it up for the player's current controlled character, when the game starts. It also binds the input to open the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
 
 ### Character
 
-For character, maybe you already have a character class in your project. First thing you need to remember to do is to make sure your character implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character.
+If you are using your own character, first thing you need to remember to do is to make sure it implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character.
 
 To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented.
 
@@ -46,16 +34,11 @@ To make your own character work with FMGInvSys however, it's helpful to look at 
 
 For a concrete example, collecting item is implemented in `AFMGInvSysCharacter::Server_CollectItem_Implementation`. It simply finds adjacent `AFMGInvSysItem` actors within item collection range, gets their item cores, adds the item cores to the inventory by calling `UFMGInvSysInventory::AddItem`, and finally destroys the items' physical forms from the world.
 
-The example of item collecting happens when character interacts with the world. However, do know that inventory actions can also come from inventory menu. Take a look at `AFMGInvSysCharacter::ApplyItemUsage`. This method is called by `UFMGInvSysInventoryMenu`, which passes the target item core, and specific item usage. A big switch tree "maps" different item usages to different handler methods. You are recommended to understand the article on item usages as well.
-
-Using your own character is more complicated, but also more flexible. You can have new ways of how the character interacts with items. Maybe you'll add a method that allows character to heal from items. Maybe the character will collect one item at a time, instead of all items within range. You can also skip some functionalities that are implemented in FMGInvSys's character. All of these are possible, as long as you programme to `UFMGInvSysInventory`'s API of adding and removing items.
+The example of item collecting happens when character interacts with the world. However, know that item usages come from inventory menu. Setting up item usages is described in [this article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages) later.
 
 Keep in mind that it's also okay to just grab the code in `AFMGInvSysCharacter`, and put it in your own character class.
 
 After you've written code in your own character class, that calls `UFMGInvSysInventory`'s API, don't forget to set up input bindings.
-
-## About expanding on FMGInvSys's character
-It's tempting to start from using `BP_FMGInvSysCharacter`, and then write more functionalities to it. Please read the caution on modifying the plugin directly [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Be-careful-when-modifying-the-plugin-directly). An alternative is to copy the code from `AFMGInvSysCharacter` into your own character class.
 
 ---
 At this point, you'll have a character that can navigate the world, collect FMGInvSys items, and interact with them!
