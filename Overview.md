@@ -8,7 +8,7 @@ The architecture of the plugin can be divided into an **integral** part and a **
 
 ## The integral part
 
-The integral part has things like the item classes, the inventory class, the classes that make up the inventory menu, and the item combiner. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system plugin.
+The integral part has things like the item classes, the inventory class, the classes that make up the inventory menu, and the item combiner. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system.
 
 ## The peripheral part
 
