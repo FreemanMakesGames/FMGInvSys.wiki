@@ -8,7 +8,7 @@ The architecture of the plugin can be divided into an **integral** part and a **
 
 ## The integral part
 
-The integral part has things like the item classes, the inventory class, and the classes that make up the inventory menu. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system plugin.
+The integral part has things like the item classes, the inventory class, the classes that make up the inventory menu, and the item combiner. These are "integral" because item, inventory, and inventory menu are what people expect from an inventory system plugin.
 
 ## The peripheral part
 
@@ -32,11 +32,15 @@ The tricky part is when you update the plugin, if you ever need to. Updating a p
 
 The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version.
 
-This option requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option is convenient when starting out, but requires labor when you update things.**
+This option requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option can yield immediate results when starting out, but requires labor when you update things.**
 
 ## Option: Write your own implementation
 
-Then you probably don't want to ditch your character for FMGInvSys's character. 
+This option is for if your project already has what FMGInvSys tries to provide, or if you want to avoid the labor that comes with updating stuff. Fortunately, it's not much work to bridge FMGInvSys with your implementations, at least in my opinion. Exactly how to do so is covered in later articles, and you can always refer to FMGInvSys's implementations.
+
+# Outro
+
+I'm sorry for the extra complications that exists in this inventory system plugin. But to me, that seems like a nature of game, which I didn't expect when starting this project. FMGInvSys's item combination took some efforts, but at this point it also appears as a challenge to make an inventory system plugin that's robust, but also flexible for various projects. Feedbacks are greatly appreciated!
 
 
 
