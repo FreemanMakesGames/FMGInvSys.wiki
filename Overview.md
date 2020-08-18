@@ -36,7 +36,7 @@ Therefore, you, the user of the plugin, will need to write your own implementati
 
 **The tricky part is when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. If you've made modifications to the plugin, they will be lost. The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version. So if you will both modify and update the plugin, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
 
-This complication can be ignored if your project is small or medium-sized, and won't ever need an engine or plugin update.
+On the flip side, this complication can be ignored if your project is small or medium-sized, and won't ever need an engine or plugin update.
 
 Now let's look at our options, and their trade-offs.
 
