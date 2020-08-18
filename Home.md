@@ -5,6 +5,6 @@ You are suggested to read in this order:
 2. [Creating a new item](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Creating-a-new-item)
 3. [Setting up UI](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-UI)
 4. [Setting up input and character](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character)
-5. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
-6. [Setting up item usage](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages)
+5. [Setting up item usage](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages)
+6. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
 7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
