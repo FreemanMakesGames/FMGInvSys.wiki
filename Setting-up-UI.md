@@ -4,7 +4,7 @@ FMGInvSys already provides an inventory menu implementation. Its C++ base class 
 
 ## Option 2: Use your own implementation
 
-Since the inventory menu is regarded as an integral part of the inventory system, at least in the case of FMGInvSys, a lot of work was put into implementing `UFMGInvSysInventoryMenu`. In addition to setting up buttons, texts, and containers that hold item icons, it also handles things like reactivity, which means when data (inventory) change, the display (inventory menu) change accordingly.
+Since the inventory menu is regarded as an integral part of the inventory system, at least in the case of FMGInvSys, a lot of work was put into implementing `UFMGInvSysInventoryMenu`. In addition to setting up buttons, texts, and containers that hold item icons, it also handles things like reactivity, which means when data (inventory) change, the display (inventory menu) changes accordingly.
 
 If you decide to write your own inventory menu, it looks like you'll be benefiting from the plugin less, and need to do a lot of work yourself. However, it is recognized that FMGInvSys's inventory menu may not always meet a project's need. For example, `WBP_InventoryMenu` shows item usage buttons, and item description on the side, while you may want them to show at cursor position. It may be easier if you make a copy of `UFMGInvSysInventoryMenu` class, and make small changes to it when starting out. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
 
