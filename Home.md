@@ -1,12 +1,10 @@
 Welcome to the FMGInvSys wiki! Here's a list of articles on how to use the FMGInvSys plugin in your project.
 
 You are suggested to read in this order:
-1. [Creating a new item](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Creating-a-new-item)
-2. [Setting up input and character](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character)
-3. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
-4. Setting up item dismantling
-5. Setting up item usage
-
-...
-
-Articles without a link are WIP.
+1. [Overview](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview)
+2. [Creating a new item](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Creating-a-new-item)
+3. [Setting up UI](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-UI)
+4. [Setting up input and character](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character)
+5. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
+6. [Setting up item usage](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages)
+7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
