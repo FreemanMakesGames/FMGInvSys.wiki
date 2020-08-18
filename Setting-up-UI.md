@@ -1,4 +1,4 @@
-An important part of the inventory system, is the inventory menu UI. In the [previous article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character), we bound an input named "OpenInventory", which is supposed to display the inventory menu. In this article, let's look at how the inventory menu is set up.
+An important part of the inventory system, is the inventory menu UI. In the [previous article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character), we bound an input to display the inventory menu. In this article, let's look at how the inventory menu is set up.
 
 ## Option 1: Use FMGInvSys's implementation
 
