@@ -22,7 +22,7 @@ Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Eithe
 
 ### Input to open the inventory menu
 
-FMGInvSys's player controller creates the inventory menu widget, and sets it up for the player's current controlled character, when the game starts. It also binds the input to open the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself. Note that typically you should use FMGInvSys's inventory menu class `WBP_InventoryMenu`, though more details about UI are discussed in [this article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-UI) later.
+FMGInvSys's player controller specifies an inventory menu class, creates it when the game starts, and sets it up for the player's current controlled character. It also binds the input to open the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
 
 ### Character
 
