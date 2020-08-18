@@ -44,7 +44,7 @@ Now let's look at our options, and their trade-offs.
 
 This option is okay only if you don't have the corresponding classes yet. Let's say you don't have a character yet. Then it's tempting and convenient to just start using FMGInvSys's character, and build more functionalities to it as your game evolves.
 
-This option requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option can yield immediate results when starting out, but requires labor when you update things.**
+This option also requires you to evaluate how often you'll upgrade the engine, or update the plugin, and how much work it will be to re-apply your modification to the newer plugin. **In summary, this option can yield immediate results when starting out, but requires labor when you update things.**
 
 ## Option: Write your own implementation
 
