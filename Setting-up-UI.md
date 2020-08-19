@@ -14,7 +14,7 @@ You can create a C++ subclass of `UFMGInvSysInventoryMenu`, and add functionalit
 
 ### A note about overriding base methods
 
-The previous options allow you to add functionalities. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. Let the author know about your use case, if you want overriding to be considered for future updates.
+The previous options allow you to add functionalities. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case.
 
 ## Option 4: Write your own C++ implementation
 
