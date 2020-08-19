@@ -8,3 +8,5 @@ You are suggested to read in this order:
 5. [Setting up item usage](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages)
 6. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
 7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
+8. (WIP) Item combination with custom logic
+9. (WIP) Item widgets with any customization
