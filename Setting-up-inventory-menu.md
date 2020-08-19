@@ -24,5 +24,5 @@ Studying the `UFMGInvSysInventoryMenu` class should help your implementation get
 
 
 ---
-<sup>1</sup> It is recognized that making a duplicate `WBP_InventoryMenu` is not ideal. The drawback is that if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
+<sup>1</sup> It is recognized that if the plugin user wants to keep adhering to FMGInvSys's provided implementation, and preserve their own modifications to it across plugin updates, making a duplicate `WBP_InventoryMenu` is not ideal. This is because if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
 
