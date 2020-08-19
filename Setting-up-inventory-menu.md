@@ -22,6 +22,7 @@ If you decide to write your own inventory menu, it looks like you'll be benefiti
 
 Studying the `UFMGInvSysInventoryMenu` class should help your implementation get started. You can also copy the code, and make small incremental changes at first. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
 
+
 ---
-[1] It is recognized that making a duplicate `WBP_InventoryMenu` is not ideal. The drawback is that if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
+<sup>1</sup> It is recognized that making a duplicate `WBP_InventoryMenu` is not ideal. The drawback is that if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
 
