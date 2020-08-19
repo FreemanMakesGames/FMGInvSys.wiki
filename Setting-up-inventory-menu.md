@@ -10,9 +10,7 @@ You can add functionalities in your widget blueprint. But they'll only be visibl
 
 Finally, remember to specify the "Item Clicker Class" and "Item Usage Button Class" in the widget blueprint. These are 2 UPROPERTIES from `UFMGInvSysInventoryMenu`. For each property, the drop down menu will at least show FMGInvSys's implementation. Choose the option prefixed by `WBP_`.
 
-### A note about overriding base methods
-
-You can add functionalities on top of FMGInvSys's implementation. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider overriding for future updates.
+For overriding FMGInvSys's implementation, please refer to this footnote<sup>2</sup>.
 
 ## Option 2: Write your own C++ implementation
 
@@ -24,5 +22,7 @@ Studying the `UFMGInvSysInventoryMenu` class should help your implementation get
 
 
 ---
+
 <sup>1</sup> It is recognized that if the plugin user wants to keep adhering to FMGInvSys's provided implementation, and preserve their own modifications to it across plugin updates, making a duplicate `WBP_InventoryMenu` is not ideal. This is because if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
 
+<sup>2</sup> You can add functionalities on top of FMGInvSys's implementation. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider overriding for future updates.
