@@ -18,6 +18,8 @@ It is recognized that FMGInvSys's inventory menu may not always meet a project's
 
 Maybe the first thing you should look at is the `OnItemCoresUpdated` event in `UFMGInvSysInventory`. It's fired when an item is added or removed from the inventory, so your inventory menu should listen to it, and update the display accordingly. You'll also need to know how an "item clicker" works, which is coded in `UFMGInvSysItemClicker`. In short, it's a widget that holds a button, which accepts mouse-clicks from the player. It also has a slot, which holds "item widgets". Item widgets are briefly covered when we were [creating items](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Creating-a-new-item). The remaining tasks are probably just adding item clickers to or remove them from various containers, and setting up UI elements like buttons and texts.
 
+A side note is that you won't be able to use FMGInvSys's player controller if you write your own C++ inventory menu, because FMGInvSys's player controller's "Inventory Menu Class" property can only be of type `UFMGInvSysInventoryMenu`. Changing its source code won't work either, as things from a plugin can't depend on things from a project.
+
 As always, studying the source code along the way should help you. You can also copy code from FMGInvSys, and make small incremental changes to it. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
 
 
