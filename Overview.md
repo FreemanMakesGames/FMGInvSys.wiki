@@ -34,7 +34,7 @@ Having learned about the plugin's architecture, and the caution on modifying the
 
 ## Option 1: Not use an example implementation
 
-This is a typical option. For example, you can choose not to use the plugin's example character. What you need to do then is to add your implementation to your character, so it can use FMGInvSys. This process is usually straightforward. In the case of the character, it simply means making your character implement an interface from FMGInvSys.
+This is a typical option. For example, you can choose not to use the plugin's example character. What you need to do then is to add your implementation to your character, so it can use FMGInvSys. This process is usually straightforward.
 
 This option is typical because it's rather expected that the developer of the game project implements things like the character system, not the developer of an inventory system plugin 😄 
 
