@@ -12,7 +12,7 @@ Finally, remember to specify the "Item Clicker Class" and "Item Usage Button Cla
 
 ### A note about overriding base methods
 
-The previous options allow you to add functionalities. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider overriding for future updates.
+You can add functionalities. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider overriding for future updates.
 
 ## Option 2: Write your own C++ implementation
 
