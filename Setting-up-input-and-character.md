@@ -43,8 +43,3 @@ There's an example character `BP_FMGInvSysCharacter`. It can collect, combine, d
 `BP_FMGInvSysCharacter` has a property named "Item Collection Range", under the category "FMGInvSys". This specifies the radius within which the character can collect items.
 
 Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Either set the "Default Pawn Class" in your game mode to `BP_FMGInvSysCharacter`, and put a `Player Start` actor in the level; or drag `BP_FMGInvSysCharacter` into the level, and manually possess it later in your project's code.
-
----
-At this point, you'll have a character that can navigate the world, collect FMGInvSys items, and interact with them!
-
-
