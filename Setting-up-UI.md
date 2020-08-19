@@ -2,8 +2,7 @@
 
 FMGInvSys already provides an inventory menu implementation. Its C++ base class is `UFMGInvSysInventoryMenu`, and its blueprint subclass is `WBP_InventoryMenu`. You do still have the freedom of tweaking the provided `WBP_InventoryMenu`. Mainly, you can change the layout and appearance.
 
-If you need to make changes to `WBP_InventoryMenu`, it is recommended that you make a copy of it outside of the plugin when starting out, due to
-the [complications of plugin update](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) mentioned before. It is recognized that making a duplicate `WBP_InventoryMenu` is not ideal. The drawback is that if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
+If you need to make changes to `WBP_InventoryMenu`, due to the [complications of plugin update](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) mentioned before, it is recommended that you make a copy of it outside of the plugin when starting out. It is recognized that making a duplicate `WBP_InventoryMenu` is not ideal. The drawback is that if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
 
 ## Option 2: Inherit from `UFMGInvSysInventoryMenu` in blueprint
 
