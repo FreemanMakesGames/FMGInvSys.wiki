@@ -12,7 +12,7 @@ Next, for Element 0's __value__, specify `BP_WhiteGemCore`. This is the result i
 
 For an item combination with multiple result items, the process is similar. Add an element in "Class Map Multiple", and insert source items to the "key". Then insert the multiple result items to the "value".
 
-## Using the item combiner
+## Use the item combiner
 
 The item combiner is an actor, so it needs to exist in the world. In FMGInvSys's implementation, a game mode spawns an item combiner when the game starts, and provides a getter for it. Your implementation can vary, as long as the item combiner can be accessed by other classes.
 
