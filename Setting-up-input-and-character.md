@@ -4,7 +4,7 @@ Having an inventory system implies a character that can collect and drop items, 
 
 Here's a good document on how input works in Unreal: https://docs.unrealengine.com/en-US/Gameplay/Input/index.html
 
-FMGInvSys comes with some example implementations. You do have the options of using or not using them, and the complications are already described [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#complications) in the overview.
+FMGInvSys comes with some example implementations. You do have the options of using or not using them, and the complications are already described [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) in the overview.
 
 ## Option 1: Use your own implementations
 
