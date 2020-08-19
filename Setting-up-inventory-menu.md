@@ -14,11 +14,11 @@ For overriding FMGInvSys's implementation, please refer to this footnote<sup>2</
 
 ## Option 2: Write your own C++ implementation
 
-Since the inventory menu is regarded as an integral part of the inventory system, at least in the case of FMGInvSys, a lot of work was put into implementing `UFMGInvSysInventoryMenu`. In addition to setting up buttons, texts, and containers that hold item icons, it also handles things like reactivity, which means when data (inventory) change, the display (inventory menu) changes accordingly.
+It is recognized that FMGInvSys's inventory menu may not always meet a project's need. For example, `WBP_InventoryMenu` shows item usage buttons, and item description on the side, while you may want them to show at cursor position. Although FMGInvSys's implementation of an inventory menu seems pretty robust, it may not be an awful lot of work to pull of your own, if you want to.
 
-If you decide to write your own inventory menu, it looks like you'll be benefiting from the plugin less, and need to do a lot of work yourself. However, it is recognized that FMGInvSys's inventory menu may not always meet a project's need. For example, `WBP_InventoryMenu` shows item usage buttons, and item description on the side, while you may want them to show at cursor position.
+Maybe the first thing you should look at is the `OnItemCoresUpdated` event in `UFMGInvSysInventory`. It's fired when an item is added or removed from the inventory, so your inventory menu should listen to it, and update the display accordingly. You'll also need to know how an "item clicker" works, which is coded in `UFMGInvSysItemClicker`. In short, it's a widget that holds a button, which accepts mouse-clicks from the player. It also has a slot, which holds "item widgets". Item widgets are briefly covered when we were [creating items](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Creating-a-new-item).
 
-Studying the `UFMGInvSysInventoryMenu` class should help your implementation get started. You can also copy the code, and make small incremental changes at first. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
+As always, studying the source code along the way should help you. You can also copy code from FMGInvSys, and make small incremental changes to it. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
 
 
 ---
