@@ -14,7 +14,7 @@ Finally, remember to specify the "Item Clicker Class" and "Item Usage Button Cla
 
 The previous options allow you to add functionalities. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider overriding for future updates.
 
-## Option 4: Write your own C++ implementation
+## Option 2: Write your own C++ implementation
 
 Since the inventory menu is regarded as an integral part of the inventory system, at least in the case of FMGInvSys, a lot of work was put into implementing `UFMGInvSysInventoryMenu`. In addition to setting up buttons, texts, and containers that hold item icons, it also handles things like reactivity, which means when data (inventory) change, the display (inventory menu) changes accordingly.
 
