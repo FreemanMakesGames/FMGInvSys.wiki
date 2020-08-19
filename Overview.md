@@ -20,9 +20,7 @@ The integral part has things like the item classes, the inventory class, the cla
 
 ### The example implementations
 
-The example implementations is FMGInvSys's attempt to bring further convenience to the user, beyond the scope of an inventory system. It has things like a character class, a game mode, and a player controller. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them.
-
-The example implementations represent one way of how FMGInvSys can be used. But the reality is, they probably won't meet all of your project's needs. A game's inventory system is closely tied to its character system, and different games have different characters. There are different valid ways to handle inventory menu widget, and item combiner, other than what FMGInvSys provides too. Therefore, you, the user of the plugin, will need to write your own peripheral implementation, to have FMGInvSys serve your project's specific needs.
+The example implementations is FMGInvSys's attempt to bring further convenience to the user, beyond the scope of an inventory system. It has things like a character class, a game mode, and a player controller. [Here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Peripheral-classes) is a brief description of them. The example implementations represent one way of how FMGInvSys can be used. But the reality is, they probably won't fit your project completely, or meet all its needs.
 
 ### Caution on modifying and updating the plugin
 
