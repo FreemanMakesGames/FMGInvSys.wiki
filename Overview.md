@@ -46,7 +46,7 @@ This option is typical because it's rather expected that the developer of the ga
 
 ### Option 2: Inherit from an example implementation's C++ class
 
-This option is good if you like the an example implementation, and want to add on it. Since your subclass will inherit from, and thus depend on, a class from the plugin, when the plugin gets updated, there can be some maintenance work. This kind of maintenance is expected when update happens.
+This option is good if you like the an example implementation, and want to build on it. Due to the inheritance, if during a plugin update, the C++ base class of that example implementation is changed, there can be some maintenance work.
 
 Note that if you make a copy of the concrete<sup>2</sup> blueprint class of an example implementation, you not only effectively inherit from that example implementation's C++ class, but also get a higher starting point because FMGInvSys has already done some work in the blueprint.
 
