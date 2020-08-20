@@ -26,8 +26,6 @@ The example implementations is FMGInvSys's attempt to bring further convenience 
 
 It's temping to just use and modify FMGInvSys's example implementations directly. **But the tricky part comes when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. If you've made modifications to the plugin's example implementations, they will be lost. The same challenge exists if you upgrade your Unreal Engine version, which requires a plugin build for the newer engine version. So if you will both modify and update the plugin, it's critical to use a version control system, or other means of backup. After the update, you'll need to carefully re-apply your modifications to the new version of the plugin.
 
-On the flip side, this complication can be ignored if your project is small or medium-sized, or is anticipated to not need an engine or plugin update.
-
 # Suggested ways to use the plugin
 
 Having learned about the plugin's architecture, and the caution on modifying the plugin directly, here are ways you can reasonably use the plugin. Keep in mind that you'll always be using the plugin's integral part. The difference basically comes down to how to use the example implementations. Also know that you can follow different options on different pieces of the example implementations.
