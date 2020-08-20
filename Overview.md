@@ -28,7 +28,7 @@ It's temping to just use and modify FMGInvSys's example implementations directly
 
 # Suggested ways to use the plugin
 
-So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively. The author hopes not to tell you, the plugin user, which strategy is better, but rather each strategy's implications and trade-offs.
+So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively. The author hopes not to tell you which strategy is better, but rather each strategy's implications and trade-offs.
 
 ## For the integral part
 
