@@ -28,18 +28,36 @@ It's temping to just use and modify FMGInvSys's example implementations directly
 
 # Suggested ways to use the plugin
 
-Having learned about the plugin's architecture, and the caution on modifying the plugin directly, here are ways you can reasonably use the plugin. Keep in mind that you'll always be using the plugin's integral part. The difference basically comes down to how to use the example implementations. Also know that you can follow different options on different pieces of the example implementations.
+So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively. The author hopes not to tell you, the plugin user, which strategy is better, but rather each strategy's implications and trade-offs.
 
-## Option 1: Not use an example implementation
+## For the integral part
+
+In a typical use case, you'll make no changes to the plugin's integral part. You'll just get improvements on the integral part from the plugin updates. You do have the option to modify the integral part, should the situation arise. If you do so, then your version of the plugin will deviate from official versions. From this point on you'll likely need to maintain the plugin on your own, and stop getting official updates. As an alternative, you are not prohibited from trying to bring your modification to the newer plugin. Just beware that it's possibly laborious.
+
+## For the example implementations
+
+Keep in mind that you can choose different strategies for different pieces of the example implementations.
+
+### Option 1: Not use an example implementation at all
 
 This is a typical option. For example, you can choose not to use the plugin's example character. What you need to do then is to programme your character to FMGInvSys's interface. Such processes are usually straightforward.
 
 This option is typical because it's rather expected that the developer of the game project implements things like the character system, not the developer of an inventory system plugin 😄 
 
-## Option 2: Inherit from an example implementation's C++ class
+### Option 2: Inherit from an example implementation's C++ class
 
-This option is good if you like the an example implementation, and want to add on it. Since your subclass will inherit from, and thus depend on, a class from the plugin, when the plugin gets updated, there can be some maintenance work. But you won't downright lose your implementation.
+This option is good if you like the an example implementation, and want to add on it. Since your subclass will inherit from, and thus depend on, a class from the plugin, when the plugin gets updated, there can be some maintenance work. This kind of maintenance is expected when update happens.
 
-## Option 3: Use and modify an example implementation directly
+Note that if you make a copy of the concrete<sup>2</sup> blueprint class of an example implementation, you not only effectively inherit from that example implementation's C++ class, but also get a higher starting point because FMGInvSys has already done some work in the blueprint.
 
-This option is good only if you don't plan to upgrade your engine, or update the plugin, during the development of your project; or if you are prototyping and want to see immediate results.
+### Option 3: Use and modify an example implementation directly
+
+This option is good only under one of these conditions:
+* You don't plan to update the plugin or the engine.
+* You are willing to re-apply your modification to the newer plugin.
+* You are prototyping and want to see immediate results.
+
+---
+<sup>1</sup> This is not uncommon in game dev.
+
+<sup>2</sup> Blueprint class is considered "concrete" here, because it's the end product of the implementation.
