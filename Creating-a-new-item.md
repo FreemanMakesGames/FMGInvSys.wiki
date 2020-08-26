@@ -18,6 +18,10 @@ An item needs an "item clicker", which can be thought of as the item's icon, and
 
 Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint class has a property "Item Core Class", under category "FMGInvSys". Point it to `BP_BlueGemCore`.
 
-Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Clicker Class" to `WBP_FMGInvSysItemClicker`.
+Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Clicker Class" to `WBP_FMGInvSysItemClicker`. Also, assign an icon<sup>1</sup> to the "Icon" property. FMGInvSys will put this icon onto the item clicker's button.
 
 At this point, we've created an item that can work with FMGInvSys. Feel free to drag `BP_BlueGem` into the level.
+
+---
+
+<sup>1</sup>The exact type is `UTexture2D`.
