@@ -12,7 +12,7 @@ For the second asset, create a blueprint class that inherits from `FMGInvSysItem
 
 ### Item clicker
 
-An item needs an "item clicker", which can be thought of as the item's icon, and is the item's visual representation in the inventory menu. It's called a "clicker" because it also requires a button, so the player can click on it. You have the option to make your own item clicker, which is covered later. For now, we'll be using a default one, already provided by FMGInvSys.
+An item needs an "item clicker", which can be thought of as the item's 2D icon, and is the item's visual representation in the inventory menu. It's called a "clicker" because it also requires a button, so the player can click on it. You have the option to make your own item clicker, which is covered later. For now, we'll be using a default one, already provided by FMGInvSys.
 
 ---
 
