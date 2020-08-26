@@ -10,17 +10,14 @@ For the first asset, create a blueprint class that inherits from `FMGInvSysItem`
 
 For the second asset, create a blueprint class that inherits from `FMGInvSysItemCore`. Name it something like `BP_BlueGemCore`. `UFMGInvSysItemCore` inherits from `UObject`. It contains the info of this item, and exists without a physical form in the world.
 
-### Item widget
+### Item clicker
 
-For the third asset, create a __widget__ blueprint. Name it something like `WBP_BlueGem`. Re-parent it to `FMGInvSysItemWidget`. As the compiler shows, we need to add an image widget, and name it `Image_Icon`. The purpose of this widget blueprint is to give the item a representation in the inventory menu UI. Currently `UFMGInvSysItemWidget::NativePreConstruct` kinda hardcodes it to be a 150x150 square with auto size. You may also need to anchor and align it in the center.
+An item needs an "item clicker", which can be thought of as the item's icon, and is the item's visual representation in the inventory menu. It's called a "clicker" because it also requires a button, so the player can click on it. You have the option to make your own item clicker, which is covered later. For now, let's use a default one, provided by FMGInvSys.
+
+---
 
 Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint class has a property "Item Core Class", under category "FMGInvSys". Point it to `BP_BlueGemCore`.
 
-Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Widget Class" to `WBP_BlueGem`.
+Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`, and point "Item Clicker Class" to `WBP_FMGInvSysItemClicker`.
 
 At this point, we've created an item that can work with FMGInvSys. Feel free to drag `BP_BlueGem` into the level.
-
-
-
-
-
