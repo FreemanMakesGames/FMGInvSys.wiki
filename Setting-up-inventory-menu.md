@@ -7,7 +7,7 @@ FMGInvSys already provides an inventory menu implementation. Its C++ base class 
 
 You can add functionalities in your widget blueprint. But they'll only be visible in blueprint, not C++. Optionally, you can create a C++ subclass of `UFMGInvSysInventoryMenu` "in the middle", and add functionalities in the C++ subclass, which can be accessed both from blueprints and C++. Then for the visual part, create a widget blueprint subclass of your C++ subclass.
 
-Finally, remember to specify the "Item Clicker Class" and "Item Usage Button Class" in the widget blueprint. These are 2 UPROPERTIES from `UFMGInvSysInventoryMenu`. For each property, the drop down menu will at least show FMGInvSys's implementation. Choose the option prefixed by `WBP_`.
+Finally, remember to specify the "Item Clicker Class" and "Item Usage Button Class" in the widget blueprint. These are 2 UPROPERTIES from `UFMGInvSysInventoryMenu`. For each property, the drop down menu will at least show FMGInvSys's implementation, which are prefixed by `WBP_FMGInvSys...`.
 
 For overriding FMGInvSys's implementation, please refer to this footnote<sup>2</sup>.
 
