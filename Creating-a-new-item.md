@@ -1,6 +1,6 @@
 The use of FMGInvSys starts with creating items that can work with it. In this article we take a blue gem item as an example.
 
-2 pieces of assets are essential for an FMGInvSys item. It's a good idea to create a directory for each item.
+3 pieces of assets are essential for an FMGInvSys item. It's a good idea to create a directory for each item.
 
 ### Item
 
