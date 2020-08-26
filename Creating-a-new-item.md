@@ -24,4 +24,4 @@ At this point, we've created an item that can work with FMGInvSys. Feel free to 
 
 ---
 
-<sup>1</sup>The exact type is `UTexture2D`.
+<sup>1</sup> The exact type is `UTexture2D`.
