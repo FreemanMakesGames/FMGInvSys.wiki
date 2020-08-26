@@ -4,7 +4,7 @@ The use of FMGInvSys starts with creating items that can work with it. In this a
 
 ### Item
 
-For the first asset, create a blueprint class that inherits from `FMGInvSysItem`. Name it something like `BP_BlueGem`. `AFMGInvSysItem`, in C++, inherits from `AActor`. So this blueprint class will be the physical representation of the item in the world. Typically we'll give it a mesh, and whatever else that's needed to make it look good in the world.
+For the first asset, create a blueprint class that inherits from `FMGInvSysItem`. Name it something like `BP_BlueGem`. In C++, `AFMGInvSysItem`, inherits from `AActor`. So this blueprint class will be the physical representation of the item in the world. Typically we'll give it a mesh, and whatever else that's needed to make it look good in the world.
 
 ### Item core
 
