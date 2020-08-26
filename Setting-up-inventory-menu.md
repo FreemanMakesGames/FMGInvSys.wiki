@@ -1,10 +1,9 @@
 ## Option 1: Use FMGInvSys's implementation
 
-FMGInvSys already provides an inventory menu implementation. Its C++ base class is `UFMGInvSysInventoryMenu`, and its widget blueprint subclass is `WBP_InventoryMenu`. You do still have the freedom of tweaking the provided `WBP_InventoryMenu`. Mainly, you can change the layout and appearance.
-
-If you need to make changes to `WBP_InventoryMenu`, due to the [complications of plugin update](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) mentioned before, it is recommended that you make a copy of it outside of the plugin when starting out<sup>1</sup>.
-
-The main objective here is to make a widget blueprint that inherits from `UFMGInvSysInventoryMenu`. Making a copy of `WBP_Inventory`, in essence, does exactly that, but with a visual setup provided by FMGInvSys. If you are making your own widget blueprint subclass from scratch, know that `UFMGInvSysInventoryMenu` has required quite a few widgets to be present, through the `meta = ( BindWidget )` specifier in the `UPROPERTY` macro. So make sure your widget blueprint has them.
+FMGInvSys already provides an inventory menu implementation. Its C++ base class is `UFMGInvSysInventoryMenu`, and its widget blueprint subclass is `WBP_FMGInvSysInventoryMenu`. The main objective here is to use a widget blueprint that inherits from `UFMGInvSysInventoryMenu`. Your options here are:
+1. Use `WBP_FMGInvSysInventoryMenu` directly. Beware of the [caution](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) mentioned earlier.
+2. Make a copy of `WBP_FMGInvSysInventoryMenu` outside of the plugin. This is the same as making a widget blueprint subclass of `UFMGInvSysInventoryMenu`, but already with some setup work done by FMGInvSys.
+3. Make a widget blueprint subclass of `UFMGInvSysInventoryMenu` from scratch. Know that `UFMGInvSysInventoryMenu` has required quite a few widgets to be present, through the `meta = ( BindWidget )` specifier in the `UPROPERTY` macro. So make sure your widget blueprint has them.
 
 You can add functionalities in your widget blueprint. But they'll only be visible in blueprint, not C++. Optionally, you can create a C++ subclass of `UFMGInvSysInventoryMenu` "in the middle", and add functionalities in the C++ subclass, which can be accessed both from blueprints and C++. Then for the visual part, create a widget blueprint subclass of your C++ subclass.
 
