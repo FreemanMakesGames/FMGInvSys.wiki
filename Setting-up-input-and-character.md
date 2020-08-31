@@ -18,7 +18,7 @@ There's a prototype player controller `BP_FMGInvSysPlayerController`. If you are
 
 ### Character
 
-There's an prototype character `BP_FMGInvSysCharacter`. It can collect, combine, dismantle, drop, destroy, and equip items. `BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Navigate to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`. You'll find what input need to be set up. Besides input for movement, you'll also need to add an input action named "CollectItem", as shown in `SetupPlayerInputComponent`.
+There's a prototype character `BP_FMGInvSysCharacter`. It can collect, combine, dismantle, drop, destroy, and equip items. `BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Navigate to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`. You'll find what input need to be set up. Besides input for movement, you'll also need to add an input action named "CollectItem", as shown in `SetupPlayerInputComponent`.
 
 `BP_FMGInvSysCharacter` has a property named "Item Collection Range", under the category "FMGInvSys". This specifies the radius within which the character can collect items.
 
