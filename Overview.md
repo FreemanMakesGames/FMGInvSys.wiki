@@ -28,29 +28,21 @@ It's temping to just use and modify FMGInvSys's prototypes directly. **But the t
 
 # Suggested ways to use the plugin
 
-So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively. The author hopes not to tell you which strategy is better, but rather each strategy's implications and trade-offs.
+So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively.
 
-## For the integral part
+### Using a blueprint as is
 
-In a typical use case, you'll make no changes to the plugin's integral part. You'll just get improvements on the integral part from the plugin updates. You do have the option to modify the integral part, should the situation arise. If you do so, then your version of the plugin will diverge from official versions. From this point on you'll likely need to maintain the plugin on your own, and stop getting official updates. As an alternative, you are not prohibited from trying to bring your modification to the newer plugin. Just beware that it's possibly laborious.
+A blueprint can be considered as a final concrete implementation. If you find a blueprint from the plugin to be exactly what you want, you can just use it as it. An example is FMGInvSys's "item clicker" blueprint `WBP_FMGInvSysItemClicker`, which is a pretty standard way of how an item should look and behave in the inventory menu.
 
-## For the prototypes
+### Inheriting from C++
 
-Keep in mind that you can choose different strategies for different prototypes.
+More commonly, you may like the plugin's C++ implementation of some mechanics, but don't want the final blueprint. An example is the inventory menu. You may not like the visual setup of FMGInvSys's in `WBP_FMGInvSysInventoryMenu`. So you can simply make a blueprint that inherits from the C++ class `UFMGInvSysInventoryMenu`, add in the essential widgets, and lay them out the way you like it.
 
-### Option 1: Not use a prototype at all
+### Not using an asset at all
 
-This is a typical option. For example, you can choose not to use the plugin's prototype character. What you need to do then is to programme your character to FMGInvSys's interface. Such processes are usually straightforward.
+This is typical for the prototypes. For example, you may already have a character class. In this case you are expected to programme your character class to FMGInvSys's interfaces, rather than use FMGInvSys's character. This is even more so the case for FMGInvSys's player controller and game mode.
 
-This option is typical because it's rather expected that the developer of the game project implements things like the character system, not the developer of an inventory system plugin 😄 
-
-### Option 2: Inherit from a prototype's C++ class
-
-This option is good if you like the a prototype, and want to build on it. Regular maintenance work may be needed when a plugin update changes a prototype's C++ class.
-
-Note that if you make a copy of the concrete<sup>2</sup> blueprint class of a prototype, you not only effectively inherit from that prototype's C++ class, but also get a higher starting point because FMGInvSys has already done some work in the blueprint.
-
-### Option 3: Use and modify an example implementation directly
+### Using and modifying a plugin asset directly
 
 This option is good only under one of these conditions:
 * You don't plan to update the plugin or the engine.
