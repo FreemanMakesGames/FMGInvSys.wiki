@@ -42,7 +42,7 @@ More conveniently, you can make a copy of `WBP_FMGInvSysInventoryMenu` outside o
 
 ### Not using an asset at all
 
-This is typical for the prototypes. For example, you may already have a character class. In this case you are expected to programme your character class to FMGInvSys's interfaces, rather than use FMGInvSys's character. This is even more so the case for FMGInvSys's player controller and game mode.
+This is typical for the prototypes. For example, you may already have a character class. In this case you are expected to programme your character class to FMGInvSys's interfaces, rather than to use FMGInvSys's character. This is even more so the case for FMGInvSys's player controller and game mode.
 
 ### Using and modifying a plugin asset directly
 
