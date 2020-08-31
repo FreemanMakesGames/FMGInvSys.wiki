@@ -26,7 +26,7 @@ The prototypes is FMGInvSys's attempt to bring further convenience to the user, 
 
 It's temping to just use and modify FMGInvSys's prototypes directly. **But the tricky part comes when you update the plugin, if you ever need to.** Updating a plugin in Unreal is done by removing the entirety of the old plugin directory under `Plugins/`, and swapping in the new one. If you've made any modifications to the plugin directly, they will be lost. The same challenge exists if you upgrade your Unreal Engine version, which likely requires a plugin build for the newer engine version. Read on for various strategies to resolve this.
 
-# Suggested ways to use the plugin
+# Strategies to use the plugin
 
 So if you plan to never update the plugin or the engine for your project<sup>1</sup>, you can use and modify the plugin however you want. But if you do anticipate updates, there are different strategies to use this plugin effectively.
 
