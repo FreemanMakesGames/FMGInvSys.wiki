@@ -8,7 +8,7 @@ FMGInvSys already provides an inventory menu implementation. Its C++ base class 
 
 ## Option 2: Write your own C++ implementation
 
-It is recognized that the underlying mechanics of FMGInvSys's inventory menu may not always meet a project's need. For example, it shows item usage buttons, and item description on the side, while you may want them to show at cursor position. FMGInvSys's implementation of an inventory menu is pretty robust. If you decide to make your own, the amount of work will be much more, but hopefully not overwhelming.
+It is recognized that the underlying mechanics of FMGInvSys's inventory menu may not always meet a project's need. For example, it shows item usage buttons, and item description on the side, while you may want them to show at cursor position. Even in such cases, you should be able to just inherit from FMGInvSys's classes and add features to them. But if you do decide to write your own inventory menu from scratch, the amount of work will be much more, but hopefully not overwhelming.
 
 Maybe the first thing you should look at is the `OnItemCoresUpdated` event in `UFMGInvSysInventory`. It's fired when an item is added or removed from the inventory, so your inventory menu should listen to it, and update the display accordingly. You'll also need to know about "item clicker", which is coded in `UFMGInvSysItemClicker`. In short, it's a button which also displays the item's icon. The remaining tasks are probably just adding item clickers to or remove them from various containers, and setting up UI elements like buttons and texts.
 
