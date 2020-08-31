@@ -41,7 +41,7 @@ Finally, don't forget to set up input bindings.
 
 ### Input to open the inventory menu
 
-FMGInvSys's player controller specifies an inventory menu class, creates it when the game starts, and sets it up for the player's current controlled character. It also binds an input action named "OpenInventory" to a method that toggles the display of the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
+FMGInvSys's player controller specifies an inventory menu class, creates it when the game starts, and sets it up for the player's current controlled character. It also binds an input action to a method that toggles the display of the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
 
 
 ---
