@@ -25,7 +25,7 @@ Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Eithe
 
 ### Character
 
-If you are using your own character, first thing you need to remember to do is to make sure it implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `FMGInvSysInventory` component to your character<sup>1</sup>.
+If you are using your own character, first thing you need to remember to do is to make sure it implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add an `FMGInvSysInventory` component to your character<sup>1</sup>.
 
 To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented.
 
