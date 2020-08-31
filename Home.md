@@ -6,7 +6,9 @@ You are suggested to read in this order:
 3. [Setting up inventory menu](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-inventory-menu)
 4. [Setting up input and character](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-input-and-character)
 5. [Setting up item usage](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages)
+
 At this point, you should have got a working inventory system. This means your character can collect items and your player can open the inventory menu and use the items in some ways. The rest of the docs covers the optional but really cool features.
+
 6. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
 7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
 8. Item combination with custom logic (Docs are WIP)
