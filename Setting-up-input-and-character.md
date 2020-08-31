@@ -4,9 +4,24 @@ Having an inventory system implies a character that can collect and drop items, 
 
 Here's a good document on how input works in Unreal: https://docs.unrealengine.com/en-US/Gameplay/Input/index.html
 
-FMGInvSys comes with some example implementations. You do have the options of using or not using them, and the complications are already described [here](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#caution-on-modifying-and-updating-the-plugin) in the overview.
+## Option 1: Use [prototypes](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Overview#the-prototypes)
 
-## Option 1: Use your own implementations
+It's probably easier to try out the prototypes first, just to see how things work. Using the prototypes mostly boils down to binding inputs, and setting default classes for the game mode.
+
+### Player controller
+
+There's an example player controller `BP_FMGInvSysPlayerController`. If you are using it, you'll need to add an input action named "OpenInventory". This is required by the code at `AFMGInvSysPlayerController::SetupInputComponent`. This action toggles the inventory menu.
+
+### Character
+
+There's an example character `BP_FMGInvSysCharacter`. It can collect, combine, dismantle, drop, destroy, and even equip items. `BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Navigate to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`. You'll find what input need to be set up. Besides input for movement, you'll also need to add an input action named "CollectItem", as shown in `SetupPlayerInputComponent`.
+
+`BP_FMGInvSysCharacter` has a property named "Item Collection Range", under the category "FMGInvSys". This specifies the radius within which the character can collect items.
+
+Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Either set the "Default Pawn Class" in your game mode to `BP_FMGInvSysCharacter`, and put a `Player Start` actor in the level; or drag `BP_FMGInvSysCharacter` into the level, and manually possess it later in your project's code.
+
+
+## Option 2: Use your own implementations
 
 ### Input to open the inventory menu
 
@@ -27,19 +42,3 @@ The example of item collecting happens when character interacts with the world. 
 Keep in mind that it's also okay to just grab the code from FMGInvSys's examples and put it in your own classes.
 
 Finally, don't forget to set up input bindings.
-
-## Option 2: Use FMGInvSys's implementations
-
-Things are simpler if you choose to use FMGInvSys's implementations. It mostly boils down to binding inputs, and setting default classes for the game mode.
-
-### Player controller
-
-There's an example player controller `BP_BasicPlayerController`. If you are using it, you'll need to add an input action named "OpenInventory". This is required by the code at `AFMGInvSysPlayerController::SetupInputComponent`.
-
-### Character
-
-There's an example character `BP_FMGInvSysCharacter`. It can collect, combine, dismantle, drop, destroy, and even equip items. `BP_FMGInvSysCharacter` is based on the character from Unreal's third person template. You need to set up basic input for character's movement, unless your project also starts from Unreal's third person template. Navigate to the C++ method `AFMGInvSysCharacter::SetupPlayerInputComponent`. You'll find what input need to be set up. Besides input for movement, you'll also need to add an input action named "CollectItem", as shown in `SetupPlayerInputComponent`.
-
-`BP_FMGInvSysCharacter` has a property named "Item Collection Range", under the category "FMGInvSys". This specifies the radius within which the character can collect items.
-
-Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Either set the "Default Pawn Class" in your game mode to `BP_FMGInvSysCharacter`, and put a `Player Start` actor in the level; or drag `BP_FMGInvSysCharacter` into the level, and manually possess it later in your project's code.
