@@ -6,8 +6,6 @@ FMGInvSys already provides an inventory menu implementation. Its C++ base class 
 2. If your widget blueprint inherits directly from `UFMGInvSysInventoryMenu`, the functionalities you add there will only be visible in blueprint, not C++. Optionally, you can create a C++ subclass of `UFMGInvSysInventoryMenu` "in the middle", and add functionalities in the C++ subclass, which can be accessed both from blueprints and C++.
 3. Remember to specify the "Item Clicker Class" and "Item Usage Button Class" in your widget blueprint. These are 2 UPROPERTIES from `UFMGInvSysInventoryMenu`. For each property, the drop down menu will at least show FMGInvSys's implementation, which are prefixed by `WBP_FMGInvSys...`
 
-For overriding FMGInvSys's implementation, please refer to this footnote<sup>2</sup>.
-
 ## Option 2: Write your own C++ implementation
 
 It is recognized that FMGInvSys's inventory menu may not always meet a project's need. For example, `WBP_InventoryMenu` shows item usage buttons, and item description on the side, while you may want them to show at cursor position. FMGInvSys's implementation of an inventory menu is pretty robust. The amount of work to make your own will be much more, but hopefully not overwhelming.
@@ -17,10 +15,3 @@ Maybe the first thing you should look at is the `OnItemCoresUpdated` event in `U
 A side note is that you won't be able to use FMGInvSys's player controller if you write your own C++ inventory menu, because FMGInvSys's player controller's "Inventory Menu Class" property can only be of type `UFMGInvSysInventoryMenu`. Changing its type directly in plugin's source code won't work either, as things from a plugin can't depend on things from a project.
 
 As always, studying the source code along the way should help you. You can also copy code from FMGInvSys, and make small incremental changes to it. At this point though, I don't have plan to write a complete document on how to write an inventory menu for FMGInvSys, unless the demand becomes high.
-
-
----
-
-<sup>1</sup> It is recognized that if the plugin user wants to keep adhering to FMGInvSys's provided implementation, and preserve their own modifications to it across plugin updates, making a duplicate `WBP_InventoryMenu` is not ideal. This is because if a new version of the plugin comes with a new and improved `WBP_InventoryMenu`, the plugin's user won't be able to use it, without abandoning or re-applying their modifications on the older `WBP_InventoryMenu`. Workarounds are sought after for this problem.
-
-<sup>2</sup> You can add functionalities on top of FMGInvSys's implementation. But most of the methods in `UFMGInvSysInventoryMenu` can't be overriden. The plugin author has briefly attempted to make almost all methods `BlueprintNativeEvent` with virtual C++ implementations. But it turned out to require code change that's more than trivial. If you are finding the ability of overriding beneficial, you can change the declaration of base methods so that they can be overriden in C++ or in blueprint. The author would like to hear about your use case, and consider supporting overrides for future updates.
