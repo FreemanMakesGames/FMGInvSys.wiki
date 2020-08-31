@@ -34,7 +34,7 @@ So if you plan to never update the plugin or the engine for your project<sup>1</
 
 A blueprint can be considered as a final concrete implementation. If you find a blueprint from the plugin to be exactly what you want, you can just use it as is. An example is FMGInvSys's "item clicker" blueprint `WBP_FMGInvSysItemClicker`, which is a pretty standard way of how an item should look and behave in the inventory menu.
 
-When you're starting out, maybe you should always try this option when you can, because it can quickly give you an idea of how things work.
+When you're starting out, maybe you should always try this option when you can, because it can quickly give you an idea of how things work, whether to modify something, and what to modify.
 
 ### Inheriting from C++
 
