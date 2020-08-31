@@ -8,9 +8,13 @@ Here's a good document on how input works in Unreal: https://docs.unrealengine.c
 
 It's probably easier to try out the prototypes first, just to see how things work. Using the prototypes mostly boils down to binding inputs, and setting default classes for the game mode.
 
+### Game mode
+
+There's a prototype game mode `BP_FMGInvSysGameMode`. It specifies to use the prototype player controller and the prototype character. It also creates an item combiner in `StartPlay`. You do need to specify the "Item Combiner Class". For now, just set it to be `FMGInvSysItemCombiner`, to prevent an `ensure` assertion.
+
 ### Player controller
 
-There's an example player controller `BP_FMGInvSysPlayerController`. If you are using it, you'll need to add an input action named "OpenInventory". This is required by the code at `AFMGInvSysPlayerController::SetupInputComponent`. This action toggles the inventory menu.
+There's a prototype player controller `BP_FMGInvSysPlayerController`. If you are using it, you'll need to add an input action named "OpenInventory". This is required by the code at `AFMGInvSysPlayerController::SetupInputComponent`. This action toggles the inventory menu.
 
 ### Character
 
