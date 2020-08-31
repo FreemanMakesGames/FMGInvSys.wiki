@@ -7,6 +7,7 @@ The main objective here is to use a widget blueprint that inherits from `UFMGInv
 1. If you are making a widget blueprint subclass of `UFMGInvSysInventoryMenu` from scratch, `UFMGInvSysInventoryMenu` has required quite a few widgets to be present, through the `meta = ( BindWidget )` specifier in the `UPROPERTY` macro. So make sure your widget blueprint has them.
 2. Remember to specify the "Item Clicker Class" and "Item Usage Button Class" in your widget blueprint. These are 2 UPROPERTIES from `UFMGInvSysInventoryMenu`. For each property, the drop down menu will at least show FMGInvSys's implementation, which are prefixed by `WBP_FMGInvSys...`
 3. If your widget blueprint inherits directly from `UFMGInvSysInventoryMenu`, the functionalities you add there will only be visible in blueprint, not C++. Optionally, you can create a C++ subclass of `UFMGInvSysInventoryMenu` "in the middle", and add functionalities in the C++ subclass, which can be accessed both from blueprints and C++.
+4. If you make a C++ subclass of any of the FMGInvSys's C++ UI classes, you very likely need to add the "UMG" module in `<YourProjectName>.Build.cs`.
 
 ## Option 2: Write your own C++ implementation
 
