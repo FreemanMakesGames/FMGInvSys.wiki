@@ -38,6 +38,8 @@ A blueprint can be considered as a final concrete implementation. If you find a 
 
 More commonly, you may like the plugin's C++ implementation of some mechanics, but don't want the final blueprint. An example is the inventory menu. You may not like the visual setup of FMGInvSys's in `WBP_FMGInvSysInventoryMenu`. So you can simply make a blueprint that inherits from the C++ class `UFMGInvSysInventoryMenu`, add in the essential widgets, and lay them out the way you like it.
 
+More conveniently, you can make a copy of `WBP_FMGInvSysInventoryMenu` outside of the plugin. This is effectively creating a blueprint subclass of `UFMGInvSysInventoryMenu`, while having FMGInvSys's layout as a starting point.
+
 ### Not using an asset at all
 
 This is typical for the prototypes. For example, you may already have a character class. In this case you are expected to programme your character class to FMGInvSys's interfaces, rather than use FMGInvSys's character. This is even more so the case for FMGInvSys's player controller and game mode.
