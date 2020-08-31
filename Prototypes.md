@@ -10,4 +10,4 @@ FMGInvSys provides a player controller `BP_FMGInvSysPlayerController`. It inheri
 
 ### Game mode
 
-FMGInvSys provides a game mode `BP_BasicGameMode`. It inherits from `AFMGInvSysGameMode`. It specifies some FMGInvSys's classes to be the default classes of the game. It also spawns the item combiner when the game starts.
+FMGInvSys provides a game mode `BP_FMGInvSysGameMode`. It inherits from `AFMGInvSysGameMode`. It specifies some FMGInvSys's classes to be the default classes of the game. It also spawns the item combiner when the game starts.
