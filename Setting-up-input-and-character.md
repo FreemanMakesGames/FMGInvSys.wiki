@@ -23,13 +23,9 @@ Telling the game to use `BP_FMGInvSysCharacter` is fairly straightforward. Eithe
 
 ## Option 2: Use your own implementations
 
-### Input to open the inventory menu
-
-FMGInvSys's player controller specifies an inventory menu class, creates it when the game starts, and sets it up for the player's current controlled character. It also binds an input action named "OpenInventory" to a method that toggles the display of the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
-
 ### Character
 
-If you are using your own character, first thing you need to remember to do is to make sure it implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `UFMGInvSysInventory` component to your character. If your character needs to be able to drop items, give it a `UFMGInvSysItemDrop` component as well. The item drop component is a scene component, and its location is where the item will be dropped from the character.
+If you are using your own character, first thing you need to remember to do is to make sure it implements the `IFMGInvSysInventoryOwner` C++ interface. Just as importantly, add a `UFMGInvSysInventory` component to your character.
 
 To make your own character work with FMGInvSys however, it's helpful to look at how FMGInvSys's character is implemented.
 
@@ -39,6 +35,10 @@ For a concrete example, collecting item is implemented in `AFMGInvSysCharacter::
 
 The example of item collecting happens when character interacts with the world. However, know that item usages come from inventory menu. Setting up item usages is described in [this article](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-usages) later.
 
-Keep in mind that it's also okay to just grab the code from FMGInvSys's examples and put it in your own classes.
+Keep in mind that it's also okay to just grab the code from the prototype character and put it in your own classes.
 
 Finally, don't forget to set up input bindings.
+
+### Input to open the inventory menu
+
+FMGInvSys's player controller specifies an inventory menu class, creates it when the game starts, and sets it up for the player's current controlled character. It also binds an input action named "OpenInventory" to a method that toggles the display of the inventory menu. If you are not using FMGInvSys's player controller, then these are what you need to implement yourself.
