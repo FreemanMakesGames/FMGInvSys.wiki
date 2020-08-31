@@ -53,5 +53,3 @@ This option is good only under one of these conditions:
 
 ---
 <sup>1</sup> This is not uncommon in game dev.
-
-<sup>2</sup> Blueprint class is considered "concrete" here, because it's the end product of the implementation.
