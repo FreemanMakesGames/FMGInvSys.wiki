@@ -1,6 +1,6 @@
 # Intro
 
-The purpose of FMGInvSys plugin is to provide a reasonably robust inventory system. The uniquely flexible item combination is where it shines, but it also tries to provide other useful implementations such as an inventory menu, a character, and so on.
+The purpose of FMGInvSys plugin is to provide a reasonably robust inventory system. The uniquely flexible item combinations and item widget setup are where it shines, but it also tries to provide other useful implementations such as an inventory menu, a character, and so on.
 
 # Architecture
 
