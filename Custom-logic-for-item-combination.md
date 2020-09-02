@@ -113,4 +113,4 @@ All that's left to do is placing a `BP_Cube` in the level, and set its Cube Type
 
 ---
 
-Beware that in a case where source item cores are of different classes, it needs slightly more work in the combination function. You'll likely need a for-loop that traverses through the source array, and use [IsA](https://docs.unrealengine.com/en-US/API/Runtime/CoreUObject/UObject/UObjectBaseUtility/IsA/index.html) to find out which item core is of what class.
+Beware that in a case where source item cores are of different classes, it needs slightly more work in the combine function. You'll likely need a for-loop that traverses through the source array, and use [IsA](https://docs.unrealengine.com/en-US/API/Runtime/CoreUObject/UObject/UObjectBaseUtility/IsA/index.html) to find out which item core is of what class.
