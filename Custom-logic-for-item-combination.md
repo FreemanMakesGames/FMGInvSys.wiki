@@ -14,12 +14,14 @@ class FMGINVSYSDOCS_API UCubeCore : public UFMGInvSysItemCore
 
 public:
 
-	UPROPERTY( BlueprintCallable )
+	UFUNCTION( BlueprintCallable )
 	FString GetCubeType() const { return CubeType; }
+
+	UFUNCTION( BlueprintCallable )
+	void SetCubeType( FString InCubeType ) { CubeType = InCubeType; }
 	
 protected:
 
-	UPROPERTY( EditInstanceOnly )
 	FString CubeType;
 	
 };
@@ -27,4 +29,81 @@ protected:
 
 ### Function mapping in item combiner
 
-We then need to map the array of source item classes, to a function that returns the combination result. 
+Item combinations with custom logic work by mapping the array of source item classes, to a function that returns the combination result. For this, we need to create a C++ item combiner. I'll leave the demonstration to the code itself.
+
+ItemCombiner.h
+```cpp
+UCLASS()
+class FMGINVSYSDOCS_API AItemCombiner : public AFMGInvSysItemCombiner
+{
+	GENERATED_BODY()
+
+protected:
+
+	virtual void BeginPlay() override;
+
+protected:
+
+	FFMGInvSysCombineDelegate CombineTwoCubesDelegate;
+
+protected:
+
+	UPROPERTY( EditDefaultsOnly )
+	TSubclassOf<UFMGInvSysItemCore> CubeCoreClass;
+
+	UPROPERTY( EditDefaultsOnly )
+	TSubclassOf<UFMGInvSysItemCore> CylinderCoreClass;
+
+protected:
+
+	FFMGInvSysCombineResult CombineTwoCubes( TArray<UFMGInvSysItemCore*> SourceItemCores );
+	
+};
+```
+
+ItemCombiner.cpp
+```cpp
+// Fill out your copyright notice in the Description page of Project Settings.
+
+
+#include "ItemCombiner.h"
+
+#include "../Items/CubeCore.h"
+
+void AItemCombiner::BeginPlay()
+{
+    Super::BeginPlay();
+
+    FFMGInvSysItemCoreClassArray Source;
+    Source.ItemCoreClasses.Add( CubeCoreClass );
+    Source.ItemCoreClasses.Add( CubeCoreClass );
+    CombineTwoCubesDelegate.BindUObject( this, &AItemCombiner::CombineTwoCubes );
+    FunctionMap.Add( Source, CombineTwoCubesDelegate );
+}
+
+FFMGInvSysCombineResult AItemCombiner::CombineTwoCubes( TArray<UFMGInvSysItemCore*> SourceItemCores )
+{
+    FFMGInvSysCombineResult Result;
+
+    UCubeCore* CubeCore0 = Cast<UCubeCore>( SourceItemCores[ 0 ] );
+    UCubeCore* CubeCore1 = Cast<UCubeCore>( SourceItemCores[ 1 ] );
+
+    if ( CubeCore0->GetCubeType() == CubeCore1->GetCubeType() )
+    {
+        Result.ResultItems.Add( NewObject<UFMGInvSysItemCore>( this, CylinderCoreClass ) );
+    }
+    else
+    {
+        // By doing nothing here, Result.ResultItems will be empty,
+        // So character will destroy the source cubes, but add nothing new.
+    }
+
+    Result.Successful = true;
+
+    return Result;
+}
+```
+
+Since an item core is an UObject and can't be directly placed in the level, we can initialize the cube core's cube type from its actor wrapper `BP_Cube`.
+In the blueprint editor, give `BP_Cube` a string variable `CubeType`, and set "Instance Editable" to be true. The initialization is easy:
+
