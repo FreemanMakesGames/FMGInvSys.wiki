@@ -105,5 +105,6 @@ FFMGInvSysCombineResult AItemCombiner::CombineTwoCubes( TArray<UFMGInvSysItemCor
 ```
 
 Since an item core is an UObject and can't be directly placed in the level, we can initialize the cube core's cube type from its actor wrapper `BP_Cube`.
-In the blueprint editor, give `BP_Cube` a string variable `CubeType`, and set "Instance Editable" to be true. The initialization is easy:
+In the blueprint editor, give `BP_Cube` a string variable `CubeType`, and set "Instance Editable" to be true. The initialization is trivial: https://blueprintue.com/blueprint/foh4-800/
 
+All that's left to do is placing a `BP_Cube` into the level, and set its Cube Type in the Details panel.
