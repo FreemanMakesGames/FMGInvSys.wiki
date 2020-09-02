@@ -11,5 +11,5 @@ At this point, you should have got a working inventory system. This means your c
 
 6. [Setting up item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-combination)
 7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
-8. Item combination with custom logic (Docs are WIP)
+8. [Custom logic for item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Custom-logic-for-item-combination)
 9. [Making a custom item clicker](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Making-a-custom-item-clicker)
