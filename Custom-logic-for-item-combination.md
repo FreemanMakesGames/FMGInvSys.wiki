@@ -27,6 +27,8 @@ protected:
 };
 ```
 
+(Note that `CubeType` needs to be replicated to work in multiplayer.)
+
 ### Function mapping in item combiner
 
 Item combinations with custom logic work by mapping the array of source item classes, to a function that returns the combination result. For this, we need to create a C++ item combiner. I'll leave the demonstration to the code itself.
