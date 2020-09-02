@@ -8,6 +8,12 @@ To make your own item clicker from scratch, first create a widget blueprint. If 
 
 ### Customization
 
-Customization is where you have a great deal of freedom.
+Customization is where you have a great deal of freedom. You can add new widgets or change existing ones. To hide `Text_Count` though, you'll need to change its visibility. Note that at run time, in `UFMGInvSysItemClicker::SetItemCore_Implementation`, the item clicker will put item core's `Icon` onto `Clicker`, and set `Clicker` to draw as image. If these are not what you want, then you need to set the "Custom Button Style" variable to be true.
 
-For a starting point, let's take a look at `WBP_FMGInvSysItemClicker`. In the Graph Editing Mode, you can see it overrides various methods from the C++ base class `UFMGInvSysItemClicker`. Combined with new widgets added in the blueprint, and animations, 
+You can also have highlighting when certain actions happen. For a starting point, let's take a look at `WBP_FMGInvSysItemClicker`. In the Graph Editing Mode, you can see it overrides various methods from the C++ base class `UFMGInvSysItemClicker`. Combined with new widgets added in the blueprint, and animations, you can make any style of highlighting. Not to mention that you can add highlighting for more occasions than provided. For example, if you want an item clicker to show a piece of text upon mouse hovering, simply add the new text widget, set its "Is Variable" to be true, bind `Clicker`'s "On Hovered" event to some blueprint nodes that toggles the text's visibility.
+
+Don't forget that an item clicker's size can also be changed. You can have an item clicker that has two or three times the regular length. In fact, inventory menu's wrap boxes can handle a series of widgets all with different sizes.
+
+### Putting it into use
+
+If your item clicker is to be shared by common items, set it to be the inventory menu's "Default Item Clicker Class". If it's for a specific item, set it to be the "Item Clicker Class" in the item core.
