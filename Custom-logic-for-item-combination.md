@@ -27,7 +27,7 @@ protected:
 };
 ```
 
-(Note that `CubeType` needs to be replicated to work in multiplayer.)
+(For it to work in multiplayer, simply replicate `CubeType`.)
 
 ### Function mapping in item combiner
 
