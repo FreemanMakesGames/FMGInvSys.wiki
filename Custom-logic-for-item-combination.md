@@ -110,3 +110,7 @@ Since an item core is an UObject and can't be directly placed in the level, we c
 In the blueprint editor, give `BP_Cube` a string variable `CubeType`, and set "Instance Editable" to be true. The initialization is trivial: https://blueprintue.com/blueprint/foh4-800/
 
 All that's left to do is placing a `BP_Cube` into the level, and set its Cube Type in the Details panel.
+
+---
+
+Beware that in a case where source item cores are of different classes, it needs slightly more work in the combination function. You'll likely need a for-loop that traverses through the source array, and use casting to find out which item core is of what class.
