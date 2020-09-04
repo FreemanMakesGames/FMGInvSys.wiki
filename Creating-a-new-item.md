@@ -20,6 +20,8 @@ Now we need to configure these assets. Open `BP_BlueGem` again. The blueprint cl
 
 Open `BP_BlueGemCore`, point "Item Class" to `BP_BlueGem`. Since we are using FMGInvSys's item clicker, we don't need to assign anything to the "Item Clicker Class". Do assign an icon to the "Icon" property<sup>1</sup>, which will be put onto item clicker's button in runtime.
 
+You probably want to give the item a description, which will be displayed in the inventory menu or somewhere else. For this, you'll need to override the `Describe` method in the item core. Notice how in this method, you have the freedom of either simply returning a literal text, or adding more logic to it for a more dynamic description.
+
 Additionally, you can set if an item's "Stackable" in `BP_BlueGemCore`. If an item is stackable, multiples of it will occupy under the same item clicker in the inventory menu. In `BP_BlueGem`, there is also an `EditAnywhere` property "Initial Count". It governs the number of items one instance actually has. **Note you can't have an unstackable item with an initial count that's more than 1.**
 
 At this point, we've created an item that can work with FMGInvSys. Feel free to drag `BP_BlueGem` into the level.
