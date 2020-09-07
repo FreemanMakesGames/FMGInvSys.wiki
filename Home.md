@@ -15,4 +15,4 @@ At this point, you should have got a working inventory system. This means your c
 9. [Making a custom item clicker](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Making-a-custom-item-clicker)
 
 # Known Bugs
-Beware of known bugs. GitHub Issues may be a good place to browse for known bugs and existing limitations. You may want to filter issues with the "Bug" label, instead of other labels like "Question".
+Beware of known bugs. GitHub Issues may be a good place to browse for known bugs and existing limitations. You may want to filter issues with the "bug" label, instead of other labels like "question".
