@@ -13,3 +13,6 @@ At this point, you should have got a working inventory system. This means your c
 7. [Setting up item dismantling](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Setting-up-item-dismantling)
 8. [Custom logic for item combination](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Custom-logic-for-item-combination)
 9. [Making a custom item clicker](https://github.com/FreemanMakesGames/FMGInvSys/wiki/Making-a-custom-item-clicker)
+
+# Known Bugs
+Beware of known bugs. GitHub Issues may be a good place to browse for known bugs and existing limitations. You may want to filter issues with the "Bug" label, instead of other labels like "Question".
